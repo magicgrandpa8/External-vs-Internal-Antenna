@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>外置與內置天線比較</title>
+<title>External vs Built-in Antenna</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
   :root {
@@ -1543,6 +1543,10 @@ document.querySelector('#page button[data-v="p1"]').click();
     tb.addEventListener('click', () => { set(!bar.classList.contains('collapsed')); window.dispatchEvent(new Event('resize')); });
   }
 })();
+</script>
+<script>
+// public web version: open in English by default (visitors can still switch language)
+(() => { const b = document.querySelector('#lang button[data-v="en"]'); if (b && !b.classList.contains('on')) b.click(); })();
 </script>
 </body>
 </html>
